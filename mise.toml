@@ -1,7 +1,7 @@
 [tools]
 go = "1.27.5"
 node = "26.15.0"
-goreleaser = "2.20.6"
+goreleaser = "2.20.7"
 svu = "3.4.4"
 
 [tasks.install]
