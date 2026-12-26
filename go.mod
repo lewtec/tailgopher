@@ -3,7 +3,7 @@ module github.com/lewtec/tailgopher
 go 1.27.0
 
 require (
-	github.com/dop251/goja v0.0.0-20261220122146-9812e7653544
+	github.com/dop251/goja v0.0.0-20261224144934-61795315d335
 	github.com/dop251/goja_nodejs v0.0.0-20260212111938-1f56ff5bcf14
 	github.com/tetratelabs/wazero v1.12.0
 )
